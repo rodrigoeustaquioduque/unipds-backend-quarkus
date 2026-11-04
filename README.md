@@ -6,11 +6,13 @@ If you want to learn more about Quarkus, please visit its website: <https://quar
 
 ## Running the application in dev mode
 
-You can run your application in dev mode that enables live coding using:
-
-```shell script
-./mvnw quarkus:dev
+The token endpoint requires `JWT_SECRET` to be set to a secret of at least 32 bytes (256 bits) for HS256. Keep this secret outside source control. For example, in PowerShell:
+```powershell
+$env:JWT_SECRET = "<your-secret-of-at-least-32-bytes>"
+.\mvnw.cmd quarkus:dev
 ```
+
+This starts the application in dev mode with live coding enabled.
 
 > **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
 

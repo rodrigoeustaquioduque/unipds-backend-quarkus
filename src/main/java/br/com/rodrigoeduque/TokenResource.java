@@ -1,4 +1,30 @@
 package br.com.rodrigoeduque;
 
+import jakarta.annotation.security.RolesAllowed;
+import jakarta.enterprise.context.RequestScoped;
+import jakarta.inject.Inject;
+import jakarta.ws.rs.Consumes;
+import jakarta.ws.rs.GET;
+import jakarta.ws.rs.Path;
+import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.core.MediaType;
+import org.eclipse.microprofile.jwt.Claim;
+import org.eclipse.microprofile.jwt.Claims;
+
+@Path("/token")
+@Produces(MediaType.APPLICATION_JSON)
+@Consumes(MediaType.APPLICATION_JSON)
+@RequestScoped
 public class TokenResource {
+
+    @Claim(standard = Claims.preferred_username)
+    private String username;
+
+    @GET
+    @Path("claim")
+    @RolesAllowed("Subscriber")
+    public String getClaim(){
+        return username;
+    }
+
 }

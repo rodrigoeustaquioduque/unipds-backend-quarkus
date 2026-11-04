@@ -1,0 +1,483 @@
+type: spec.insomnia.rest/5.0
+schema_version: "5.1"
+name: UNIPDS API 1.0.0-SNAPSHOT
+meta:
+  id: wrk_8f56293e7fde46339d92ff940dac811d
+  created: 1793755871723
+  modified: 1793756496355
+  description: ""
+collection:
+  - name: Pessoa Resource
+    meta:
+      id: fld_d7bd6cafcff74bfb94a036c091e18709
+      created: 1793756067879
+      modified: 1793756279173
+      sortKey: -1793756227816.5
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/pessoa"
+        name: Update Pessoa
+        meta:
+          id: req_9f704e1672844f7cb83cb48cf2246259
+          created: 1793755871733
+          modified: 1793756136489
+          isPrivate: false
+          description: ""
+          sortKey: -1793756084983
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "id": 0,
+              "nome": "string",
+              "anoNascimento": "string"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/pessoa"
+        name: Get Pessoa
+        meta:
+          id: req_1d7ad8ac4031484f835cede235e629aa
+          created: 1793755871734
+          modified: 1793756112487
+          isPrivate: false
+          description: ""
+          sortKey: -1793756085083
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/pessoa"
+        name: Delete Pessoa
+        meta:
+          id: req_0c8e773c8db6470591fb31fa284ed6c5
+          created: 1793755871735
+          modified: 1793756139086
+          isPrivate: false
+          description: ""
+          sortKey: -1793756084883
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: "0"
+        headers:
+          - name: Content-Type
+            value: application/json
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/pessoa"
+        name: Create Pessoa
+        meta:
+          id: req_da73964cbac54d9baa060d5636fe1b81
+          created: 1793755871737
+          modified: 1793756131677
+          isPrivate: false
+          description: ""
+          sortKey: -1793756085183
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id": 1,
+            	"nome": "RODRIGO",
+            	"anoNascimento": "1985"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Greeting Resource
+    meta:
+      id: fld_e4dff55c694c4a6789794db094a565d2
+      created: 1793756171123
+      modified: 1793756277726
+      sortKey: -1793756232948
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/hello"
+        name: Hello
+        meta:
+          id: req_1608c01c6b8e4c66bfaf0efa277e6db5
+          created: 1793755871731
+          modified: 1793756175987
+          isPrivate: false
+          description: ""
+          sortKey: -1793756175930
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Star Wars Resource
+    meta:
+      id: fld_5b3ca1c7a91e444a8e4538a6fc334914
+      created: 1793756222785
+      modified: 1793756222785
+      sortKey: -1793756222785
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/starwars/starships"
+        name: Get Starships
+        meta:
+          id: req_389c1deb3f5449989e28b400b11081ca
+          created: 1793755871738
+          modified: 1793756226709
+          isPrivate: false
+          description: ""
+          sortKey: -1793756226652
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Token Resource
+    meta:
+      id: fld_5ad248fefa4449d7a05a537777672939
+      created: 1793756242811
+      modified: 1793756275543
+      sortKey: -1793756067779
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/token"
+        name: Get Token
+        meta:
+          id: req_1bd0d17526d64287a0708de358c8427c
+          created: 1793755871740
+          modified: 1793756245639
+          isPrivate: false
+          description: ""
+          sortKey: -1793756245585
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: UniPDS Resource
+    meta:
+      id: fld_21e3b310adbb4cecb4072093b8f17554
+      created: 1793756262159
+      modified: 1793756273836
+      sortKey: -1793756232848
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/unipds"
+        name: Put I
+        meta:
+          id: req_c35ce96df5da49a4be7dd7187baabd96
+          created: 1793755871741
+          modified: 1793756270191
+          isPrivate: false
+          description: ""
+          sortKey: -1793756264590
+        method: PUT
+        body:
+          mimeType: text/plain
+        headers:
+          - name: Content-Type
+            value: text/plain
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/unipds"
+        name: Post I
+        meta:
+          id: req_0d5301b453094870855ff0477b4450f3
+          created: 1793755871743
+          modified: 1793756268195
+          isPrivate: false
+          description: ""
+          sortKey: -1793756264490
+        method: POST
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/unipds"
+        name: Get I
+        meta:
+          id: req_c6e3970d58c949b5a0b128bc81b8e766
+          created: 1793755871744
+          modified: 1793756266425
+          isPrivate: false
+          description: ""
+          sortKey: -1793756264390
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/unipds"
+        name: Delete I
+        meta:
+          id: req_7ee925d2561841eda9728d7e3826fc36
+          created: 1793755871746
+          modified: 1793756264341
+          isPrivate: false
+          description: ""
+          sortKey: -1793756264290
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_a39f9bc856b2e738d50f12c564307dc755b31385
+    created: 1793755871837
+    modified: 1793755871837
+environments:
+  name: Base environment
+  meta:
+    id: env_64219e6098a240d5b18c18b9763420c3
+    created: 1793755871729
+    modified: 1793755871729
+    isPrivate: false
+  data:
+    base_url: "{{ _.scheme }}://{{ _.host }}{{ _.base_path }}"
+  subEnvironments:
+    - name: OpenAPI env example.com
+      meta:
+        id: env_845c6c0f7f1f40048708edfb756d918d
+        created: 1793755871730
+        modified: 1793755986589
+        isPrivate: false
+        sortKey: 1793755871730
+      data:
+        scheme: http
+        base_path: localhost:8081
+        host: ""
+        bearerToken: ""
+    - name: New Environment
+      meta:
+        id: env_8b8a1e2ce74d4f59b1213364ce81173d
+        created: 1793755904673
+        modified: 1793755904673
+        isPrivate: false
+        sortKey: 1793755904673
+spec:
+  contents:
+    openapi: 3.1.0
+    paths:
+      /api/hello:
+        get:
+          responses:
+            "200":
+              description: OK
+              content:
+                text/plain:
+                  schema:
+                    type: string
+          summary: Hello
+          tags:
+            - Greeting Resource
+      /api/pessoa:
+        put:
+          requestBody:
+            content:
+              application/json:
+                schema:
+                  $ref: "#/components/schemas/Pessoa"
+            required: true
+          responses:
+            "204":
+              description: No Content
+            "400":
+              description: Bad Request
+          summary: Update Pessoa
+          tags:
+            - Pessoa Resource
+        get:
+          responses:
+            "200":
+              description: OK
+              content:
+                application/json:
+                  schema:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/Pessoa"
+          summary: Get Pessoa
+          tags:
+            - Pessoa Resource
+        delete:
+          requestBody:
+            content:
+              application/json:
+                schema:
+                  type: integer
+                  format: int32
+            required: true
+          responses:
+            "204":
+              description: No Content
+          summary: Delete Pessoa
+          tags:
+            - Pessoa Resource
+        post:
+          requestBody:
+            content:
+              application/json:
+                schema:
+                  $ref: "#/components/schemas/Pessoa"
+            required: true
+          responses:
+            "201":
+              description: Created
+            "400":
+              description: Bad Request
+          summary: Create Pessoa
+          tags:
+            - Pessoa Resource
+      /api/starwars/starships:
+        get:
+          responses:
+            "200":
+              description: OK
+              content:
+                text/plain:
+                  schema:
+                    type: string
+          summary: Get Starships
+          tags:
+            - Star Wars Resource
+      /api/token:
+        get:
+          responses:
+            "200":
+              description: OK
+              content:
+                application/json:
+                  schema:
+                    type: string
+          summary: Get Token
+          tags:
+            - Token Resource
+      /api/unipds:
+        put:
+          requestBody:
+            content:
+              text/plain:
+                schema:
+                  type: integer
+                  format: int32
+            required: true
+          responses:
+            "204":
+              description: No Content
+          summary: Put I
+          tags:
+            - Uni PDS Resource
+        post:
+          responses:
+            "201":
+              description: Created
+          summary: Post I
+          tags:
+            - Uni PDS Resource
+        get:
+          responses:
+            "200":
+              description: OK
+              content:
+                text/plain:
+                  schema:
+                    type: integer
+                    format: int32
+          summary: Get I
+          tags:
+            - Uni PDS Resource
+        delete:
+          responses:
+            "204":
+              description: No Content
+          summary: Delete I
+          tags:
+            - Uni PDS Resource
+    components:
+      schemas:
+        Pessoa:
+          type: object
+          properties:
+            id:
+              type: integer
+              format: int64
+            nome:
+              type: string
+            anoNascimento:
+              type: string
+      securitySchemes:
+        SecurityScheme:
+          type: http
+          scheme: bearer
+          bearerFormat: JWT
+          description: Authentication
+    info:
+      title: unipds API
+      version: 1.0.0-SNAPSHOT
+  meta:
+    id: spc_058b75ffb4a140d6b61ca7426d6a5ad1
+    created: 1793755871724
+    modified: 1793755871725
